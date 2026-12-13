@@ -1,5 +1,7 @@
 # CCC SOC Lab Portfolio
 
+Part of **CCC-LIVE-CYBERVERSE INTELL**. [Meet Cedrick](https://github.com/ced213gcg-design) · [Start with the defensive case studies](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here)
+
 Evidence-driven cybersecurity projects developed inside authorized, isolated laboratory environments.
 
 ## Purpose
@@ -42,13 +44,12 @@ These names document the intended/known lab topology and lineage. Current runtim
 
 A project name is not treated as proof of completion. Each capability is promoted only when sanitized artifacts or machine evidence support it.
 
-## Recruiter Evidence Links
+## Evidence you can review
 
-- [SOC Investigation Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/soc_investigation_lab.md)
-- [Security Log Analysis Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/log_analysis_lab.md)
-- [Incident Response Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/incident_response_lab.md)
-- [Threat Hunting Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/threat_hunting_lab.md)
-- [Nmap Service Scan](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/scans/service_scan1.txt)
+- [Authentication analysis](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/log_analysis_lab.md)
+- [SOC triage](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/soc_investigation_lab.md)
+- [Incident response](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/incident_response_lab.md)
+- [Threat hunting](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/threat_hunting_lab.md)
 
 ## Evidence Standard
 
